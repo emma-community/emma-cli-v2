@@ -4,27 +4,15 @@ A kubectl-quality command-line interface for the [emma cloud platform](https://e
 
 ## Installation
 
-### Homebrew (macOS / Linux)
-
 ```sh
-brew install emma-community/tap/emma
-```
-
-### Download binary
-
-Pre-built binaries for Linux, macOS, and Windows are available on the [Releases](https://github.com/emma-community/emma-cli/releases) page.
-
-### Build from source
-
-```sh
-go install github.com/emma-community/emma-cli@latest
+go install github.com/emma-community/emma-cli-v2/cmd/emma@latest
 ```
 
 Or clone and build:
 
 ```sh
-git clone https://github.com/emma-community/emma-cli.git
-cd emma-cli
+git clone https://github.com/emma-community/emma-cli-v2.git
+cd emma-cli-v2
 make build
 ```
 

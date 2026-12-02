@@ -8,8 +8,8 @@ import (
 	"testing"
 
 	emma "github.com/emma-community/emma-go-sdk"
-	"github.com/emma-community/emma-cli/cmd"
-	"github.com/emma-community/emma-cli/internal/config"
+	"github.com/emma-community/emma-cli-v2/cmd"
+	"github.com/emma-community/emma-cli-v2/internal/config"
 )
 
 // TestCLI holds a configured CLI and mock server for testing.

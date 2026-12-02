@@ -3,8 +3,8 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/emma-community/emma-cli/internal/config"
-	"github.com/emma-community/emma-cli/internal/output"
+	"github.com/emma-community/emma-cli-v2/internal/config"
+	"github.com/emma-community/emma-cli-v2/internal/output"
 	"github.com/spf13/cobra"
 )
 

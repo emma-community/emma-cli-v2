@@ -14,8 +14,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/emma-community/emma-cli/internal/api"
-	"github.com/emma-community/emma-cli/internal/auth"
+	"github.com/emma-community/emma-cli-v2/internal/api"
+	"github.com/emma-community/emma-cli-v2/internal/auth"
 	"github.com/spf13/cobra"
 )
 

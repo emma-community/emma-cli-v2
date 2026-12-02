@@ -6,9 +6,9 @@ import (
 	"strconv"
 
 	emma "github.com/emma-community/emma-go-sdk"
-	apierrors "github.com/emma-community/emma-cli/internal/apierrors"
-	"github.com/emma-community/emma-cli/internal/cmdutil"
-	"github.com/emma-community/emma-cli/internal/output"
+	apierrors "github.com/emma-community/emma-cli-v2/internal/apierrors"
+	"github.com/emma-community/emma-cli-v2/internal/cmdutil"
+	"github.com/emma-community/emma-cli-v2/internal/output"
 	"github.com/spf13/cobra"
 )
 

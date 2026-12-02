@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strconv"
 
-	apierrors "github.com/emma-community/emma-cli/internal/apierrors"
-	"github.com/emma-community/emma-cli/internal/output"
+	apierrors "github.com/emma-community/emma-cli-v2/internal/apierrors"
+	"github.com/emma-community/emma-cli-v2/internal/output"
 	"github.com/spf13/cobra"
 )
 

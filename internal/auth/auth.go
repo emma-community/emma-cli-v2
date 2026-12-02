@@ -17,8 +17,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/emma-community/emma-cli/internal/api"
-	"github.com/emma-community/emma-cli/internal/config"
+	"github.com/emma-community/emma-cli-v2/internal/api"
+	"github.com/emma-community/emma-cli-v2/internal/config"
 	emma "github.com/emma-community/emma-go-sdk"
 )
 

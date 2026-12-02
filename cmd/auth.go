@@ -6,8 +6,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/emma-community/emma-cli/internal/auth"
-	"github.com/emma-community/emma-cli/internal/config"
+	"github.com/emma-community/emma-cli-v2/internal/auth"
+	"github.com/emma-community/emma-cli-v2/internal/config"
 	"github.com/spf13/cobra"
 	"golang.org/x/term"
 )

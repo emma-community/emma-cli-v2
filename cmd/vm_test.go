@@ -9,7 +9,7 @@ import (
 	"testing"
 
 	emma "github.com/emma-community/emma-go-sdk"
-	"github.com/emma-community/emma-cli/internal/config"
+	"github.com/emma-community/emma-cli-v2/internal/config"
 )
 
 func newTestCLI(t *testing.T, handler http.Handler) (*CLI, *httptest.Server) {

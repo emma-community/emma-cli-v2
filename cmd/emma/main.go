@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/emma-community/emma-cli/cmd"
+	"github.com/emma-community/emma-cli-v2/cmd"
 )
 
 var (

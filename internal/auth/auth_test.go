@@ -9,7 +9,7 @@ import (
 	"time"
 
 	emma "github.com/emma-community/emma-go-sdk"
-	"github.com/emma-community/emma-cli/internal/config"
+	"github.com/emma-community/emma-cli-v2/internal/config"
 )
 
 // tokenResponse is a minimal token response for test servers.

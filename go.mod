@@ -1,4 +1,4 @@
-module github.com/emma-community/emma-cli
+module github.com/emma-community/emma-cli-v2
 
 go 1.22.0
 

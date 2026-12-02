@@ -5,7 +5,7 @@ import (
 	"os"
 
 	emma "github.com/emma-community/emma-go-sdk"
-	"github.com/emma-community/emma-cli/internal/config"
+	"github.com/emma-community/emma-cli-v2/internal/config"
 )
 
 // CLI holds all shared dependencies for the emma CLI.
